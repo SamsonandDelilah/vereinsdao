@@ -1,0 +1,11 @@
+UUID;Nachname;Vorname;email;Telefon;Rolle;Berechtigungen;Status;Eintrittsdatum;X.com;Whatsapp;Telegram;Adresse;Hausnummer;Postleitzahl;Bundesland;Staat;Metadaten
+550e8400-e29b-41d4-a716-446655440001;Mueller;Anna;anna.mueller@verein.at;4,36641E+11;Obmann;vorstand,kassier;ACTIVE;15.03.2023;;4,36641E+11;;Musterstr.;12;1010;Wien;ôsterreich;"{\notizen\"":\""Vorstandsmitglied seit 2023\""}"""
+550e8400-e29b-41d4-a716-446655440002;Schmidt;Ben;ben.schmidt@verein.at;4,36641E+11;Mitglied;mitglied;ACTIVE;10.01.2024;@ben_tt;;;Hauptstr.;45;1010;Wien;ôsterreich;"{\sportart\"":\""Herren\""}"""
+550e8400-e29b-41d4-a716-446655440003;Weber;Clara;clara.weber@verein.at;4,36641E+11;Kassier;kassier,vorstand;ACTIVE;01.09.2022;;4,36641E+11;@clara_tt;Bahnhofstr.;23;1220;Wien;ôsterreich;"{\bank_iban\"":\""AT12...\""}"""
+550e8400-e29b-41d4-a716-446655440004;Fischer;David;david.fischer@verein.at;4,36641E+11;Mitglied;mitglied;INACTIVE;20.11.2023;;;;Neuerweg;8;1030;Wien;ôsterreich;"{\beitraege_offen\"":\""2 Monate\""}"""
+550e8400-e29b-41d4-a716-446655440005;Klein;Eva;eva.klein@verein.at;4,36641E+11;SchriftfÅhrer;vorstand;ACTIVE;12.05.2024;@eva_tt;4,36641E+11;;Parkstr.;67;1120;Wien;ôsterreich;"{\rolle\"":\""Protokoll\""}"""
+550e8400-e29b-41d4-a716-446655440006;Hofer;Felix;felix.hofer@verein.at;4,36641E+11;Mitglied;mitglied;ACTIVE;08.07.2023;;4,36641E+11;@felix_tt;Industriestr.;15;1110;Wien;ôsterreich;"{\sportart\"":\""Jugend\""}"""
+550e8400-e29b-41d4-a716-446655440007;Gruber;Greta;greta.gruber@verein.at;4,36641E+11;Mitglied;mitglied;ACTIVE;22.02.2024;;;;Sonnenallee;34;1160;Wien;ôsterreich;"{\neues_mitglied\"":true}"""
+550e8400-e29b-41d4-a716-446655440008;Baumgartner;Hans;hans.baum@verein.at;4,36641E+11;Mitglied;mitglied;ACTIVE;05.10.2021;@hans_tt;;@hans_tt;Berggasse;9;1050;Wien;ôsterreich;"{\ehrenmitglied\"":false}"""
+550e8400-e29b-41d4-a716-446655440009;Lehner;Ingrid;ingrid.lehner@verein.at;4,36641E+11;Mitglied;mitglied;ACTIVE;01.12.2023;;4,36641E+11;;Donaukanalstr.;88;1020;Wien;ôsterreich;"{\sportart\"":\""Damen\""}"""
+550e8400-e29b-41d4-a716-446655440010;Zimmermann;Julian;julian.zimmermann@verein.at;4,36641E+11;Mitglied;mitglied;TRIAL;10.01.2025;;;;Teststr.;1;1210;Wien;ôsterreich;"{\probemitglied\"":true}"""

@@ -1,0 +1,101 @@
+# VereinsDAO Satzung (basierend auf DAO-Konzept.docx)
+# Automatisch validierbar für KI-Agenten
+
+verein:
+  name: "Fair UBI TTC Musterstadt"  # Anpassen!
+  gemeinnuetzig: true
+  zweck:
+    - "Förderung von Tischtennis-Sport"
+    - "Selbstverwaltung und Automatisierung"
+    - "Transparenz und Nachvollziehbarkeit"
+    - "Kollaboration und Gemeinschaft"
+  land: "Österreich"
+  gemeinnuetzigkeitskriterien: true  # §34 BAO
+
+# Vorstand & Rollen
+vorstand:
+  positionen:
+    - name: "Obmann"
+      aufgaben: ["Leitung_Vorstand", "Vertretung_nach_außen"]
+      wahl_modalitaet: "einfache_Mehrheit"
+    - name: "Stellvertreter_Obmann"
+      aufgaben: ["Einstand_Obmann"]
+    - name: "Kassier"
+      aufgaben: ["Finanzverwaltung", "Jahresbericht"]
+    - name: "Schriftführer"
+      aufgaben: ["Protokollführung", "Korrespondenz"]
+  amtsdauer: "2 Jahre"
+  wahl:
+    frist_einberufung: "4 Wochen"
+    quorum: 0.5  # 50%
+    modalitaet: "einfache_Mehrheit"
+    geheim: false
+  abberufung:
+    grund: ["Vertrauensbruch", "Pflichtverletzung"]
+    quorum: 0.75  # 75% absolute Mehrheit
+    frist: "2 Wochen"
+  ergänzung:
+    befugnis: "Vorstand"
+    wahlverfahren: "Mitgliederversammlung"
+
+# Mitglieder & Beiträge
+mitglieder:
+  typen:
+    - name: "ordentlich"
+      rechte: ["Abstimmung", "Vorschläge"]
+    - name: "Gast"
+      rechte: []
+    - name: "Ehrenmitglied"
+      rechte: ["Abstimmung"]
+  beitrag:
+    betrag: 12.0  # EUR/Monat
+    faelligkeit: "1. jeden Monat"
+    ermaessigung: ["Studierende", "Senioren"]
+  aufnahme:
+    verfahren: "Antrag_Vorstand"
+  austritt:
+    frist: "3 Monate"
+  ausschluss:
+    quorum: 0.75
+    grund: ["Beitragsrueckstand_6Monate", "Verstoss_Satzung"]
+
+# Versammlungen
+versammlungen:
+  ordentlich:
+    haeufigkeit: "jaehrlich_Maerz"
+    frist_einberufung: "4 Wochen"
+    quorum: 0.25  # 25%
+  sonder:
+    einberufung: ["Vorstand", "10_prozent_Mitglieder"]
+    frist: "2 Wochen"
+    quorum: 0.1   # 10%
+
+# Finanzen (Kassier-Agent)
+finanzen:
+  treasury_limit_monatlich: 0.2  # 20% Treasury
+  jahresabschluss: "jaehrlich"
+  revision: "extern_praefinanzamt"
+  gewinnverteilung: "keine"  # Gemeinnuetzigkeit
+
+# Entscheidungsfindung (aus DAO-Konzept)
+entscheidungen:
+  quorum_normal: 0.5
+  quorum_satzung: 0.75
+  veto_frist: "24 Stunden"
+  abstimmungsfrist: "7 Tage"
+
+# Punktesystem (aus DAO-Konzept Tabelle)
+punkte:
+  mitgliedschaft: 1
+  beitrag_puenktlich: 1
+  werbung: 5
+  voting: 2
+  feedback: 1
+  blog_post: 70  # pro 500 Wörter
+
+# Validierung durch KI-Agenten
+validierung:
+  ziele_pruefen: true  # Neue Tasks gegen Zweck validieren
+  budget_check: true
+  quorum_check: true
+  fristen_check: true
